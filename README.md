@@ -10,6 +10,8 @@ This portfolio demonstrates how I approach a problem: define requirements, desig
 | [**OVERLORD**](projects/OVERLORD/README.md) | AI-assisted engineering governance, agent orchestration and human oversight |
 | [RallyLens](projects/RallyLens/README.md) | Defect management, verification and release acceptance |
 | [LivMD Clinic](projects/LivMD-Clinic/README.md) | Clinical workflow architecture and information governance |
+| [LivMD EHR](projects/LivMD-EHR/README.md) | Clinical record workflow and interoperability design |
+| [LivMD Healthcare Solutions](projects/LivMD-Healthcare-Solutions/README.md) | Modular healthcare workspace and scoped tool architecture |
 | [Engineering methodology](engineering-methodology/README.md) | Reusable decision, defect and lifecycle documentation |
 | [geneXSME](projects/geneXSME/README.md) | Evidence provenance and integrity |
 | [geneXSL](projects/geneXSL/README.md) | Scientific workflow and output verification |
