@@ -12,3 +12,7 @@ These are newly authored, public-facing workflow specifications inspired by the 
 Each workflow defines purpose, inputs, permissions, outputs, verification and escalation. Use only authorized sources; distinguish observed facts, inferences and unknowns; record failed checks; ask for human decisions at consequential boundaries. Do not include private memories, credentials, proprietary source material or personal datasets.
 
 These specifications require an implementing agent and environment to be executable. They are documentation templates, not installed plugins.
+
+## Customize and review
+- [Blank customization templates](templates.md)
+- [Evidence-bounded skill audit](audit.md)
