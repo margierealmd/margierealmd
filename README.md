@@ -12,6 +12,12 @@ This portfolio demonstrates how I approach a problem: define requirements, desig
 | [LivMD Clinic](projects/LivMD-Clinic/README.md) | Clinical workflow architecture and information governance |
 | [Engineering methodology](engineering-methodology/README.md) | Reusable decision, defect and lifecycle documentation |
 
+| [geneXSME](projects/geneXSME/README.md) | Evidence provenance and integrity |
+| [geneXSL](projects/geneXSL/README.md) | Scientific workflow and output verification |
+| [Personalized Dashboard](https://github.com/margierealmd/Personalized-Dashboard) | Blank dashboard design framework |
+| [Agent and skill library](agent-skills/README.md) | Reusable workflow specifications and blank templates |
+| [Skill audit](agent-skills/audit.md) | Evidence, limitations and publication boundaries |
+
 ## Contribution and privacy
 My work combines clinical/domain expertise, owner-directed requirements and design decisions with AI-assisted implementation and review. Public examples are documentation-only or synthetic unless explicitly stated. Operational applications, private data, credentials and proprietary reference material are excluded.
 
